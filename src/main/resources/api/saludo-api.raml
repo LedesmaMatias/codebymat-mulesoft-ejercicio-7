@@ -1,0 +1,19 @@
+#%RAML 1.0
+title: saludo-api
+version: v1
+
+/saludo:
+  get:
+    displayName: Saludar
+    queryParameters:
+      nombre:
+        type: string
+        required: true
+    responses:
+      200:
+        body:
+          application/json:
+            example: |
+              {
+                "mensaje": "Hola, Leon!"
+              }
